@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,12 +8,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-        <header class="header">
-            <div>
-                <p>Testing and Validation Workflow</p>
-            </div>
-        </header>
+    <header class="header">
+        <div>
+            <p>Testing and Validation Workflow</p>
+        </div>
+    </header>
     <div class="app-container">
 
         <section class="app-header">
@@ -29,15 +31,15 @@
                     <span class="nav-text">Overview</span>
                 </a>
                 <a href="#" class="nav-item">
-                    <span class="nav-icon">⚷</span> 
+                    <span class="nav-icon">⚷</span>
                     <span class="nav-text">Pipelines</span>
                 </a>
                 <a href="#" class="nav-item">
-                    <span class="nav-icon">🖧</span> 
+                    <span class="nav-icon">🖧</span>
                     <span class="nav-text">Envs</span>
                 </a>
                 <a href="#" class="nav-item">
-                    <span class="nav-icon">⚙</span> 
+                    <span class="nav-icon">⚙</span>
                     <span class="nav-text">Settings</span>
                 </a>
             </nav>
@@ -49,7 +51,11 @@
 
         <main class="app-main">
             <div class="description">
-                <p>A robust Testing and Validation Workflow is crucial in software development because it ensures that the final product meets both technical requirements and user expectations. By identifying and resolving bugs early in the lifecycle, this process minimizes costs, enhances security, and prevents system failures. Ultimately, it guarantees reliability and performance, providing a seamless experience for the end user while maintaining the integrity of the code</p>
+                <p>A robust Testing and Validation Workflow is crucial in software development because it ensures that
+                    the final product meets both technical requirements and user expectations. By identifying and
+                    resolving bugs early in the lifecycle, this process minimizes costs, enhances security, and prevents
+                    system failures. Ultimately, it guarantees reliability and performance, providing a seamless
+                    experience for the end user while maintaining the integrity of the code</p>
             </div>
             <section class="overview-section">
                 <h2>OVERVIEW</h2>
@@ -128,6 +134,31 @@
                             <button class="btn btn-ghost"><span class="btn-icon">⚙</span> View Logs</button>
                         </div>
                     </div>
+
+
+                    <div class="stage-card">
+                        <div class="stage-header">
+                            <div class="stage-title">
+                                <span class="icon purple-icon">🐞</span>
+                                <h3>Unit Testing</h3>
+                            </div>
+                            <span class="badge badge-success">Success</span>
+                        </div>
+                        <div class="stage-body">
+                            <ul class="log-list">
+                                <li class="log-success">✔ main.test.ts (45ms)</li>
+                                <li class="log-success">✔ auth.test.ts (120ms)</li>
+                                <li class="log-success">✔ utils.test.ts (15ms)</li>
+                                <li class="log-info">ℹ Running coverage report...</li>
+                                <li class="log-accent">Statements: 98.5% (120/122)</li>
+                            </ul>
+                            <p class="log-success summary-text">Done in 2.4s.</p>
+                        </div>
+                        <div class="stage-footer">
+                            <button class="btn btn-ghost"><span class="btn-icon">↺</span> Rerun Step</button>
+                        </div>
+                    </div>
+
                     <div class="stage-card active-card">
                         <div class="stage-header">
                             <div class="stage-title">
@@ -151,28 +182,6 @@
                         </div>
                     </div>
 
-                                        <div class="stage-card">
-                        <div class="stage-header">
-                            <div class="stage-title">
-                                <span class="icon purple-icon">🐞</span>
-                                <h3>Unit Testing</h3>
-                            </div>
-                            <span class="badge badge-success">Success</span>
-                        </div>
-                        <div class="stage-body">
-                            <ul class="log-list">
-                                <li class="log-success">✔ main.test.ts (45ms)</li>
-                                <li class="log-success">✔ auth.test.ts (120ms)</li>
-                                <li class="log-success">✔ utils.test.ts (15ms)</li>
-                                <li class="log-info">ℹ Running coverage report...</li>
-                                <li class="log-accent">Statements: 98.5% (120/122)</li>
-                            </ul>
-                            <p class="log-success summary-text">Done in 2.4s.</p>
-                        </div>
-                        <div class="stage-footer">
-                            <button class="btn btn-ghost"><span class="btn-icon">↺</span> Rerun Step</button>
-                        </div>
-                    </div>
 
                     <div class="stage-card pending-card">
                         <div class="stage-header">
@@ -193,7 +202,7 @@
                         </div>
                     </div>
 
-                    
+
                     <div class="stage-card">
                         <div class="stage-header">
                             <div class="stage-title">
@@ -223,29 +232,36 @@
 
         <section class="faq-section">
             <h2>Frequently Asked Questions (FAQ)</h2>
-            
+
             <div class="faq-item">
                 <h4>What happens if an automated test fails during Step 3?</h3>
-                <p>The CI pipeline will immediately halt, and the deployment will be blocked. The developer who committed the code will receive an alert to fix the issue before the workflow can proceed.</p>
+                    <p>The CI pipeline will immediately halt, and the deployment will be blocked. The developer who
+                        committed the code will receive an alert to fix the issue before the workflow can proceed.</p>
             </div>
 
             <div class="faq-item">
                 <h4>Do we require 100% test coverage for all new code?</h3>
-                <p>No. While we encourage high coverage, our target is 80% coverage focusing on critical business logic. Quality of tests is more important than sheer quantity.</p>
+                    <p>No. While we encourage high coverage, our target is 80% coverage focusing on critical business
+                        logic. Quality of tests is more important than sheer quantity.</p>
             </div>
             <div class="faq-item">
                 <h4>Who is responsible for UAT (User Acceptance Testing)?</h3>
-                <p>UAT is typically performed by the Product Manager or a designated client stakeholder, not the QA team. QA ensures the software works; UAT ensures the software is what the business actually wanted.</p>
+                    <p>UAT is typically performed by the Product Manager or a designated client stakeholder, not the QA
+                        team. QA ensures the software works; UAT ensures the software is what the business actually
+                        wanted.</p>
             </div>
             <div class="faq-item">
                 <h4>Can we skip Staging and deploy directly to Production for a hotfix?</h3>
-                <p>Emergency hotfixes still require Unit Testing and Peer Review. However, they follow an accelerated "Hotfix Workflow" which bypasses prolonged UAT, provided the Engineering Lead approves.</p>
+                    <p>Emergency hotfixes still require Unit Testing and Peer Review. However, they follow an
+                        accelerated "Hotfix Workflow" which bypasses prolonged UAT, provided the Engineering Lead
+                        approves.</p>
             </div>
         </section>
 
         <footer class="app-footer">
             <div class="footer-content">
-                <p>&copy; 2026 Project Omega - Developers: Edward de Jesus Valderrama Blanco | Juan Camilo Lopez Rua | María Fernanda Gonzalez Díaz | Johan Javier Galvis Buitrago.</p>
+                <p>&copy; 2026 Project Omega - Developers: Edward de Jesus Valderrama Blanco | Juan Camilo Lopez Rua |
+                    María Fernanda Gonzalez Díaz | Johan Javier Galvis Buitrago.</p>
                 <div class="footer-links">
                     <a href="#">GitHub</a>
                     <a href="#">Documentación</a>
@@ -256,4 +272,5 @@
 
     </div>
 </body>
+
 </html>
